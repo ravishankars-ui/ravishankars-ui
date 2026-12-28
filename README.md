@@ -28,25 +28,36 @@
 ![C%2B%2B](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
-## Featured projects
+## Frontend projects
+
+<p align="center"><img src="assets/frontend-motion.svg" alt="Animated frontend interface preview" width="100%" /></p>
 
 <table>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/ravishankars-ui/signstem"><img src="assets/projects/signstem.svg" alt="SignSTEM project illustration" width="100%" /></a><strong>SignSTEM</strong><br />Assistive STEM learning with Indian Sign Language support.</td>
-    <td width="50%" valign="top"><a href="https://ravishankars-ui.github.io/#projects"><img src="assets/projects/mineguard.svg" alt="MineGuard AI project illustration" width="100%" /></a><strong>MineGuard AI</strong><br />Edge sensing and early-warning for mine safety.</td>
-  </tr>
-  <tr>
     <td width="50%" valign="top"><a href="https://github.com/ravishankars-ui/college-map-project"><img src="assets/projects/campus-pulse.svg" alt="Campus Pulse project illustration" width="100%" /></a><strong>Campus Pulse</strong><br />Campus navigation and student-event discovery.</td>
-    <td width="50%" valign="top"><a href="https://ravishankars-ui.github.io/#projects"><img src="assets/projects/road-condition.svg" alt="Road Condition Pipeline project illustration" width="100%" /></a><strong>Road Condition Pipeline</strong><br />YOLOv8 computer vision for road-surface hazards.</td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://ravishankars-ui.github.io/#projects"><img src="assets/projects/ai-teacher.svg" alt="AI Teacher Studio project illustration" width="100%" /></a><strong>AI Teacher Studio</strong><br />Curriculum ideas into lessons, study visuals, and assessments.</td>
-    <td width="50%" valign="top"><a href="https://github.com/ravishankars-ui/ai_trekking_device"><img src="assets/projects/solar-edge.svg" alt="Offline Solar Edge AI Assistant project illustration" width="100%" /></a><strong>Offline Solar Edge AI Assistant</strong><br />Off-grid edge vision for trekking and terrain safety.</td>
+  </tr>
+</table>
+
+## Backend, AI &amp; data projects
+
+<p align="center"><img src="assets/backend-motion.svg" alt="Animated backend data-flow illustration" width="100%" /></p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://ravishankars-ui.github.io/#projects"><img src="assets/projects/mineguard.svg" alt="MineGuard AI project illustration" width="100%" /></a><strong>MineGuard AI</strong><br />Edge sensing and early-warning for mine safety.</td>
+    <td width="50%" valign="top"><a href="https://ravishankars-ui.github.io/#projects"><img src="assets/projects/road-condition.svg" alt="Road Condition Pipeline project illustration" width="100%" /></a><strong>Road Condition Pipeline</strong><br />YOLOv8 computer vision for road-surface hazards.</td>
   </tr>
   <tr>
+    <td width="50%" valign="top"><a href="https://github.com/ravishankars-ui/ai_trekking_device"><img src="assets/projects/solar-edge.svg" alt="Offline Solar Edge AI Assistant project illustration" width="100%" /></a><strong>Offline Solar Edge AI Assistant</strong><br />Off-grid edge vision for trekking and terrain safety.</td>
     <td width="50%" valign="top"><a href="https://ravishankars-ui.github.io/#projects"><img src="assets/projects/wildlife-mesh.svg" alt="Unified Wildlife and Disaster Mesh project illustration" width="100%" /></a><strong>Unified Wildlife &amp; Disaster Mesh</strong><br />Connected sensing for wildlife and environmental alerts.</td>
+  </tr>
+  <tr>
     <td width="50%" valign="top"><a href="https://github.com/ravishankars-ui/sem-4-miniproject"><img src="assets/projects/cheat-data.svg" alt="CHEAT dataset project illustration" width="100%" /></a><strong>CHEAT Dataset Setup</strong><br />Reproducible, stratified sampling of academic abstracts.</td>
   </tr>
 </table>
 
-<sub>Project visuals are original SVG illustrations, not screenshots. See the <a href="https://ravishankars-ui.github.io/#projects">portfolio for project details</a> and <a href="https://ravishankars-ui.github.io/#achievements">awards and credentials</a>.</sub>
+<sub>Project visuals are original SVG illustrations, not screenshots. Projects are grouped by their primary interface or systems focus. See the <a href="https://ravishankars-ui.github.io/#projects">portfolio for project details</a> and <a href="https://ravishankars-ui.github.io/#achievements">awards and credentials</a>.</sub>
