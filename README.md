@@ -1,30 +1,40 @@
-# Ravi Shankar S
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ravishankars-ui/ravishankars-ui/output/github-contribution-grid-snake.svg" alt="Animated contribution graph" width="100%" />
+</p>
 
-**B.Tech Artificial Intelligence & Data Science undergraduate · Kongu Engineering College · 2025-2029**
+<h1 align="center">Hi, I’m Ravi Shankar 👋</h1>
 
-Madurai · Interested in AI/DS and Edge IoT internships
+<p align="center">
+  Open-source maintainer · Building useful things for the web
+</p>
 
-I build practical projects in computer vision, assistive NLP and Indian Sign Language, edge IoT, and full-stack development.
+<p align="center">
+  <a href="https://ravishankars-ui.github.io/#home">Website</a> ·
+  <a href="https://github.com/ravishankars-ui">GitHub</a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-6C5CE7?style=flat-square&logo=githubpages&logoColor=white)](https://ravishankars-ui.github.io/#home)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/s-ravi-shankar-79a010372)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/RAVI_SHANK_1/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:s.ravishankar5048@gmail.com)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=ravishankars-ui&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118950100%3Fu%3D1f1a238098644bd2198b636e1e84b3d97cd55302%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=ravishankars-ui&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118950100%3Fu%3D1f1a238098644bd2198b636e1e84b3d97cd55302%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of my public GitHub projects" />
+</picture>
 
-## Programming languages
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=ravishankars-ui&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=ravishankars-ui&mode=dark&v=2026-11-11" width="100%" alt="Languages used across my projects" />
+</picture>
 
-![Java (Certified)](https://img.shields.io/badge/Java-Certified-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C%2B%2B](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+## Featured project
 
-## Selected projects
+<a href="https://github.com/ravishankars-ui/reactapp">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=ravishankars-ui&i=0&r=reactapp&mode=light&v=2026-11-11" />
+    <img src="https://www.gitskins.com/api/section/map-card?username=ravishankars-ui&i=0&r=reactapp&mode=dark&v=2026-11-11" width="49%" alt="Project card for reactapp" />
+  </picture>
+</a>
 
-- **[SignSTEM](https://github.com/ravishankars-ui/signstem)** — Accessible STEM learning, with an in-page helper and an Indian Sign Language practice interface.
-- **[CHEAT dataset setup](https://github.com/ravishankars-ui/sem-4-miniproject)** — Reproducible loading and stratified sampling for a 10,000-abstract dataset.
-- **[College Map](https://github.com/ravishankars-ui/college-map-project)** — A Next.js project built with TypeScript.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=ravishankars-ui&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=ravishankars-ui&mode=dark&v=2026-11-11" width="100%" alt="Recent contributions, streak, and yearly activity" />
+</picture>
 
-[More projects](https://ravishankars-ui.github.io/#projects) · [Awards and credentials](https://ravishankars-ui.github.io/#achievements)
+<sub>Project visuals generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a>.</sub>
