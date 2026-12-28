@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="190" viewBox="0 0 640 190" role="img" aria-label="CHEAT dataset reproducible sampling and abstract data illustration">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1424"/><stop offset="1" stop-color="#18243a"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#d5e5ff" stroke-opacity=".045"/></pattern>
+  <radialGradient id="glow"><stop stop-color="#8dc5ff" stop-opacity=".25"/><stop offset="1" stop-color="#8dc5ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="640" height="190" rx="20" fill="url(#bg)" stroke="#91a4c2" stroke-opacity=".18"/>
+<rect width="640" height="190" rx="20" fill="url(#grid)"/>
+<rect x="0" y="0" width="6" height="190" rx="3" fill="#8dc5ff"/>
+<circle cx="520" cy="94" r="116" fill="url(#glow)"/>
+<path d="M390 190 535 0h105v190Z" fill="#8dc5ff" opacity=".035"/>
+<g transform="translate(520 95)" fill="none" stroke="#8dc5ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-55-48h72l18 18v80h-90z"/><path d="M17-48v22h18M-38-11h48M-38 5h48M-38 21h29"/><rect x="-39" y="34" width="12" height="12" rx="2" fill="#8dc5ff"/><rect x="-20" y="27" width="12" height="19" rx="2" fill="#8dc5ff"/><rect x="-1" y="18" width="12" height="28" rx="2" fill="#8dc5ff"/><path d="M-44 56h60"/>
+</g>
+<path d="M36 144h125" stroke="#8dc5ff" stroke-opacity=".55" stroke-width="2"/>
+<circle cx="36" cy="144" r="4" fill="#8dc5ff"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="190" viewBox="0 0 640 190" role="img" aria-label="Wildlife and disaster sensor mesh network illustration">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1424"/><stop offset="1" stop-color="#18243a"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#d5e5ff" stroke-opacity=".045"/></pattern>
+  <radialGradient id="glow"><stop stop-color="#83e0a2" stop-opacity=".25"/><stop offset="1" stop-color="#83e0a2" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="640" height="190" rx="20" fill="url(#bg)" stroke="#91a4c2" stroke-opacity=".18"/>
+<rect width="640" height="190" rx="20" fill="url(#grid)"/>
+<rect x="0" y="0" width="6" height="190" rx="3" fill="#83e0a2"/>
+<circle cx="520" cy="94" r="116" fill="url(#glow)"/>
+<path d="M390 190 535 0h105v190Z" fill="#83e0a2" opacity=".035"/>
+<g transform="translate(520 95)" fill="none" stroke="#83e0a2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-58 43 0-48 58 43M-43 20H43M-28-2H28M-14-25H14"/><path d="M-58 43 0 8 58 43M0-48v56" stroke-opacity=".5"/><circle cx="-58" cy="43" r="8" fill="#83e0a2"/><circle cx="58" cy="43" r="8" fill="#83e0a2"/><circle cx="0" cy="-48" r="8" fill="#83e0a2"/><circle cx="0" cy="8" r="8" fill="#83e0a2"/><path d="M-5-10q5-10 10 0 0 8-5 13-5-5-5-13Z" fill="#83e0a2" stroke="none"/>
+</g>
+<path d="M36 144h125" stroke="#83e0a2" stroke-opacity=".55" stroke-width="2"/>
+<circle cx="36" cy="144" r="4" fill="#83e0a2"/>
+</svg>

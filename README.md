@@ -1,40 +1,52 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ravishankars-ui/ravishankars-ui/output/github-contribution-grid-snake.svg" alt="Animated contribution graph" width="100%" />
+  <img src="assets/profile-motion.svg" alt="Animated banner: AI, data, and engineering" width="100%" />
 </p>
 
-<h1 align="center">Hi, I’m Ravi Shankar 👋</h1>
+<h1 align="center">Ravi Shankar S</h1>
+<p align="center"><strong>B.Tech Artificial Intelligence &amp; Data Science · Kongu Engineering College · 2025–2029</strong><br />Madurai · Open to AI/DS and Edge IoT internships</p>
+<p align="center">I build practical projects in computer vision, assistive NLP and Indian Sign Language, edge IoT, and full-stack development.</p>
 
 <p align="center">
-  Open-source maintainer · Building useful things for the web
+  <a href="https://ravishankars-ui.github.io/#home">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/s-ravi-shankar-79a010372">LinkedIn</a> ·
+  <a href="https://leetcode.com/u/RAVI_SHANK_1/">LeetCode</a> ·
+  <a href="mailto:s.ravishankar5048@gmail.com">Email</a>
 </p>
 
-<p align="center">
-  <a href="https://ravishankars-ui.github.io/#home">Website</a> ·
-  <a href="https://github.com/ravishankars-ui">GitHub</a>
-</p>
-
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=ravishankars-ui&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118950100%3Fu%3D1f1a238098644bd2198b636e1e84b3d97cd55302%26v%3D4&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=ravishankars-ui&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118950100%3Fu%3D1f1a238098644bd2198b636e1e84b3d97cd55302%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of my public GitHub projects" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ravishankars-ui/ravishankars-ui/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/ravishankars-ui/ravishankars-ui/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution graph" width="100%" />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=ravishankars-ui&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-legend?username=ravishankars-ui&mode=dark&v=2026-11-11" width="100%" alt="Languages used across my projects" />
-</picture>
+## Programming languages
 
-## Featured project
+![Java (Certified)](https://img.shields.io/badge/Java-Certified-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C%2B%2B](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
-<a href="https://github.com/ravishankars-ui/reactapp">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=ravishankars-ui&i=0&r=reactapp&mode=light&v=2026-11-11" />
-    <img src="https://www.gitskins.com/api/section/map-card?username=ravishankars-ui&i=0&r=reactapp&mode=dark&v=2026-11-11" width="49%" alt="Project card for reactapp" />
-  </picture>
-</a>
+## Featured projects
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=ravishankars-ui&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-log?username=ravishankars-ui&mode=dark&v=2026-11-11" width="100%" alt="Recent contributions, streak, and yearly activity" />
-</picture>
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/ravishankars-ui/signstem"><img src="assets/projects/signstem.svg" alt="SignSTEM project illustration" width="100%" /></a><strong>SignSTEM</strong><br />Assistive STEM learning with Indian Sign Language support.</td>
+    <td width="50%" valign="top"><a href="https://ravishankars-ui.github.io/#projects"><img src="assets/projects/mineguard.svg" alt="MineGuard AI project illustration" width="100%" /></a><strong>MineGuard AI</strong><br />Edge sensing and early-warning for mine safety.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/ravishankars-ui/college-map-project"><img src="assets/projects/campus-pulse.svg" alt="Campus Pulse project illustration" width="100%" /></a><strong>Campus Pulse</strong><br />Campus navigation and student-event discovery.</td>
+    <td width="50%" valign="top"><a href="https://ravishankars-ui.github.io/#projects"><img src="assets/projects/road-condition.svg" alt="Road Condition Pipeline project illustration" width="100%" /></a><strong>Road Condition Pipeline</strong><br />YOLOv8 computer vision for road-surface hazards.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://ravishankars-ui.github.io/#projects"><img src="assets/projects/ai-teacher.svg" alt="AI Teacher Studio project illustration" width="100%" /></a><strong>AI Teacher Studio</strong><br />Curriculum ideas into lessons, study visuals, and assessments.</td>
+    <td width="50%" valign="top"><a href="https://github.com/ravishankars-ui/ai_trekking_device"><img src="assets/projects/solar-edge.svg" alt="Offline Solar Edge AI Assistant project illustration" width="100%" /></a><strong>Offline Solar Edge AI Assistant</strong><br />Off-grid edge vision for trekking and terrain safety.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://ravishankars-ui.github.io/#projects"><img src="assets/projects/wildlife-mesh.svg" alt="Unified Wildlife and Disaster Mesh project illustration" width="100%" /></a><strong>Unified Wildlife &amp; Disaster Mesh</strong><br />Connected sensing for wildlife and environmental alerts.</td>
+    <td width="50%" valign="top"><a href="https://github.com/ravishankars-ui/sem-4-miniproject"><img src="assets/projects/cheat-data.svg" alt="CHEAT dataset project illustration" width="100%" /></a><strong>CHEAT Dataset Setup</strong><br />Reproducible, stratified sampling of academic abstracts.</td>
+  </tr>
+</table>
 
-<sub>Project visuals generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a>.</sub>
+<sub>Project visuals are original SVG illustrations, not screenshots. See the <a href="https://ravishankars-ui.github.io/#projects">portfolio for project details</a> and <a href="https://ravishankars-ui.github.io/#achievements">awards and credentials</a>.</sub>
