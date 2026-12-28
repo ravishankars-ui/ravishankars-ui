@@ -1,6 +1,8 @@
 # Hi, I'm Ravi Shankar 👋
 
-I build projects across accessible STEM learning, web development, and machine-learning data preparation. I'm based in Madurai.
+B.Tech Artificial Intelligence & Data Science undergraduate at Kongu Engineering College (2025-2029), focused on computer vision, assistive NLP and Indian Sign Language, edge IoT, and full-stack applications. Based in Madurai.
+
+Explore my [portfolio](https://ravishankars-ui.github.io/#home).
 
 ## Featured projects
 
