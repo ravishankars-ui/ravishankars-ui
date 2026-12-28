@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-motion.svg" alt="Animated banner: AI, data, and engineering" width="100%" />
+  <img src="assets/profile-motion.gif" alt="Animated banner: AI, data, and engineering" width="100%" />
 </p>
 
 <h1 align="center">Ravi Shankar S</h1>
@@ -30,7 +30,7 @@
 
 ## Frontend projects
 
-<p align="center"><img src="assets/frontend-motion.svg" alt="Animated frontend interface preview" width="100%" /></p>
+<p align="center"><img src="assets/frontend-motion.gif" alt="Animated frontend interface preview" width="100%" /></p>
 
 <table>
   <tr>
@@ -44,7 +44,7 @@
 
 ## Backend, AI &amp; data projects
 
-<p align="center"><img src="assets/backend-motion.svg" alt="Animated backend data-flow illustration" width="100%" /></p>
+<p align="center"><img src="assets/backend-motion.gif" alt="Animated backend data-flow illustration" width="100%" /></p>
 
 <table>
   <tr>
