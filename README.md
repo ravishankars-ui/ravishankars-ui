@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Ravi Shankar 👋
 
-<!--
-**ravishankars-ui/ravishankars-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build projects across accessible STEM learning, web development, and machine-learning data preparation. I'm based in Madurai.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[SignSTEM](https://github.com/ravishankars-ui/signstem)** — A Chrome learning companion focused on accessible STEM learning, with an in-page helper and an Indian Sign Language practice interface.
+- **[CHEAT dataset setup](https://github.com/ravishankars-ui/sem-4-miniproject)** — A reproducible data-loading workflow for a stratified 10,000-abstract sample from the CHEAT dataset.
+- **[College Map](https://github.com/ravishankars-ui/college-map-project)** — A Next.js project built with TypeScript.
+
+## Tools in my projects
+
+JavaScript · TypeScript · Python · Next.js
+
+## More
+
+[Browse my repositories](https://github.com/ravishankars-ui?tab=repositories) · [Portfolio project](https://github.com/ravishankars-ui/ravishankars-ui.github.io)
