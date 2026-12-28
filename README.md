@@ -10,9 +10,9 @@ Explore my [portfolio](https://ravishankars-ui.github.io/#home).
 - **[CHEAT dataset setup](https://github.com/ravishankars-ui/sem-4-miniproject)** — A reproducible data-loading workflow for a stratified 10,000-abstract sample from the CHEAT dataset.
 - **[College Map](https://github.com/ravishankars-ui/college-map-project)** — A Next.js project built with TypeScript.
 
-## Tools in my projects
+## Programming languages
 
-JavaScript · TypeScript · Python · Next.js
+Java (certified) · Python · JavaScript · TypeScript · C/C++ · SQL
 
 ## More
 
