@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" role="img" aria-label="Animated Project Atlas mapping languages to engineering domains and projects">
+  <defs>
+    <pattern id="atlas-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1" fill="#21262d" />
+    </pattern>
+  </defs>
+
+  <style>
+    .meta { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; letter-spacing: 1.6px; }
+    .col-hdr { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 9.5px; letter-spacing: 1.5px; fill: #6e7681; }
+    .node { fill: #161b22; stroke: #30363d; stroke-width: 1; }
+    .hub { fill: #161b22; stroke: #3d444d; stroke-width: 1.2; }
+    .lang-txt { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; font-weight: 500; fill: #e6edf3; }
+    .hub-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #f0f6fc; }
+    .hub-sub { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 9.5px; fill: #8b949e; }
+    .proj-txt { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; fill: #e6edf3; }
+    .leg-txt { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; fill: #8b949e; }
+    .wire { fill: none; stroke-width: 1.3; stroke-opacity: 0.22; }
+    .pkt { fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-dasharray: 5 18; animation: flow 2.4s linear infinite; }
+    .d1 { animation-delay: 0s; }
+    .d2 { animation-delay: -0.6s; }
+    .d3 { animation-delay: -1.2s; }
+    .d4 { animation-delay: -1.8s; }
+    .pulse { animation: pulse 2.6s ease-in-out infinite; }
+    .p2 { animation-delay: -0.9s; }
+    .p3 { animation-delay: -1.7s; }
+    @keyframes flow {
+      from { stroke-dashoffset: 46; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pkt, .pulse { animation: none; }
+      .pkt { stroke-dasharray: none; stroke-opacity: 0.45; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="898" height="438" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+  <rect x="2" y="2" width="896" height="436" rx="13" fill="url(#atlas-dots)" opacity="0.7" />
+
+  <circle class="pulse" cx="34" cy="29" r="3.5" fill="#3fb950" />
+  <text class="meta" x="48" y="33" fill="#e6edf3">PROJECT ATLAS · SYSTEMS &amp; LANGUAGES</text>
+  <text class="meta" x="864" y="33" text-anchor="end" fill="#8b949e">RAVI SHANKAR S · 2025–2029</text>
+  <line x1="24" y1="52" x2="876" y2="52" stroke="#21262d" stroke-width="1" />
+
+  <text class="col-hdr" x="36" y="71">LANGUAGES</text>
+  <text class="col-hdr" x="330" y="71">SYSTEM DOMAINS</text>
+  <text class="col-hdr" x="642" y="71">PROJECTS</text>
+
+  <g>
+    <path class="wire" stroke="#f89820" d="M208,102 C269,102 269,179 330,179" />
+    <path class="wire" stroke="#3776ab" d="M208,146 C269,146 269,113 330,113" />
+    <path class="wire" stroke="#3776ab" d="M208,146 C269,146 269,311 330,311" />
+    <path class="wire" stroke="#3178c6" d="M208,190 C269,190 269,179 330,179" />
+    <path class="wire" stroke="#f1e05a" d="M208,234 C269,234 269,179 330,179" />
+    <path class="wire" stroke="#f34b7d" d="M208,278 C269,278 269,245 330,245" />
+    <path class="wire" stroke="#e38c00" d="M208,322 C269,322 269,311 330,311" />
+
+    <path class="wire" stroke="#58a6ff" d="M518,113 C580,113 580,96.5 642,96.5" />
+    <path class="wire" stroke="#58a6ff" d="M518,113 C580,113 580,129.5 642,129.5" />
+    <path class="wire" stroke="#3fb950" d="M518,179 C580,179 580,129.5 642,129.5" />
+    <path class="wire" stroke="#3fb950" d="M518,179 C580,179 580,162.5 642,162.5" />
+    <path class="wire" stroke="#3fb950" d="M518,179 C580,179 580,195.5 642,195.5" />
+    <path class="wire" stroke="#f78166" d="M518,245 C580,245 580,228.5 642,228.5" />
+    <path class="wire" stroke="#f78166" d="M518,245 C580,245 580,261.5 642,261.5" />
+    <path class="wire" stroke="#f78166" d="M518,245 C580,245 580,294.5 642,294.5" />
+    <path class="wire" stroke="#d29922" d="M518,311 C580,311 580,327.5 642,327.5" />
+  </g>
+
+  <g>
+    <path class="pkt d1" stroke="#f89820" d="M208,102 C269,102 269,179 330,179" />
+    <path class="pkt d2" stroke="#3776ab" d="M208,146 C269,146 269,113 330,113" />
+    <path class="pkt d4" stroke="#3776ab" d="M208,146 C269,146 269,311 330,311" />
+    <path class="pkt d3" stroke="#3178c6" d="M208,190 C269,190 269,179 330,179" />
+    <path class="pkt d1" stroke="#f1e05a" d="M208,234 C269,234 269,179 330,179" />
+    <path class="pkt d2" stroke="#f34b7d" d="M208,278 C269,278 269,245 330,245" />
+    <path class="pkt d3" stroke="#e38c00" d="M208,322 C269,322 269,311 330,311" />
+
+    <path class="pkt d2" stroke="#58a6ff" d="M518,113 C580,113 580,96.5 642,96.5" />
+    <path class="pkt d4" stroke="#58a6ff" d="M518,113 C580,113 580,129.5 642,129.5" />
+    <path class="pkt d1" stroke="#3fb950" d="M518,179 C580,179 580,129.5 642,129.5" />
+    <path class="pkt d3" stroke="#3fb950" d="M518,179 C580,179 580,162.5 642,162.5" />
+    <path class="pkt d2" stroke="#3fb950" d="M518,179 C580,179 580,195.5 642,195.5" />
+    <path class="pkt d1" stroke="#f78166" d="M518,245 C580,245 580,228.5 642,228.5" />
+    <path class="pkt d3" stroke="#f78166" d="M518,245 C580,245 580,261.5 642,261.5" />
+    <path class="pkt d4" stroke="#f78166" d="M518,245 C580,245 580,294.5 642,294.5" />
+    <path class="pkt d2" stroke="#d29922" d="M518,311 C580,311 580,327.5 642,327.5" />
+  </g>
+
+  <g>
+    <rect class="node" x="36" y="86" width="172" height="32" rx="7" />
+    <circle cx="52" cy="102" r="3.5" fill="#f89820" />
+    <text class="lang-txt" x="65" y="106">Java · Certified</text>
+    <circle cx="208" cy="102" r="2.2" fill="#f89820" />
+
+    <rect class="node" x="36" y="130" width="172" height="32" rx="7" />
+    <circle cx="52" cy="146" r="3.5" fill="#3776ab" />
+    <text class="lang-txt" x="65" y="150">Python</text>
+    <circle cx="208" cy="146" r="2.2" fill="#3776ab" />
+
+    <rect class="node" x="36" y="174" width="172" height="32" rx="7" />
+    <circle cx="52" cy="190" r="3.5" fill="#3178c6" />
+    <text class="lang-txt" x="65" y="194">TypeScript</text>
+    <circle cx="208" cy="190" r="2.2" fill="#3178c6" />
+
+    <rect class="node" x="36" y="218" width="172" height="32" rx="7" />
+    <circle cx="52" cy="234" r="3.5" fill="#f1e05a" />
+    <text class="lang-txt" x="65" y="238">JavaScript</text>
+    <circle cx="208" cy="234" r="2.2" fill="#f1e05a" />
+
+    <rect class="node" x="36" y="262" width="172" height="32" rx="7" />
+    <circle cx="52" cy="278" r="3.5" fill="#f34b7d" />
+    <text class="lang-txt" x="65" y="282">C / C++</text>
+    <circle cx="208" cy="278" r="2.2" fill="#f34b7d" />
+
+    <rect class="node" x="36" y="306" width="172" height="32" rx="7" />
+    <circle cx="52" cy="322" r="3.5" fill="#e38c00" />
+    <text class="lang-txt" x="65" y="326">SQL</text>
+    <circle cx="208" cy="322" r="2.2" fill="#e38c00" />
+  </g>
+
+  <g>
+    <rect class="hub" x="330" y="89" width="188" height="48" rx="9" />
+    <circle class="pulse" cx="346" cy="113" r="4" fill="#58a6ff" />
+    <text class="hub-title" x="358" y="109">AI &amp; Computer Vision</text>
+    <text class="hub-sub" x="358" y="124">YOLOv8 · Assistive NLP</text>
+    <circle cx="330" cy="113" r="2.2" fill="#58a6ff" />
+    <circle cx="518" cy="113" r="2.2" fill="#58a6ff" />
+
+    <rect class="hub" x="330" y="155" width="188" height="48" rx="9" />
+    <circle class="pulse p2" cx="346" cy="179" r="4" fill="#3fb950" />
+    <text class="hub-title" x="358" y="175">Web &amp; Software Systems</text>
+    <text class="hub-sub" x="358" y="190">Full-Stack · Core OOP</text>
+    <circle cx="330" cy="179" r="2.2" fill="#3fb950" />
+    <circle cx="518" cy="179" r="2.2" fill="#3fb950" />
+
+    <rect class="hub" x="330" y="221" width="188" height="48" rx="9" />
+    <circle class="pulse p3" cx="346" cy="245" r="4" fill="#f78166" />
+    <text class="hub-title" x="358" y="241">Edge IoT &amp; Mesh</text>
+    <text class="hub-sub" x="358" y="256">ESP32 · LoRa · Pi</text>
+    <circle cx="330" cy="245" r="2.2" fill="#f78166" />
+    <circle cx="518" cy="245" r="2.2" fill="#f78166" />
+
+    <rect class="hub" x="330" y="287" width="188" height="48" rx="9" />
+    <circle class="pulse" cx="346" cy="311" r="4" fill="#d29922" />
+    <text class="hub-title" x="358" y="307">Data &amp; Research</text>
+    <text class="hub-sub" x="358" y="322">Pipelines · Stratified</text>
+    <circle cx="330" cy="311" r="2.2" fill="#d29922" />
+    <circle cx="518" cy="311" r="2.2" fill="#d29922" />
+  </g>
+
+  <g>
+    <rect class="node" x="642" y="83" width="222" height="27" rx="6" />
+    <circle cx="642" cy="96.5" r="2.2" fill="#58a6ff" />
+    <circle cx="656" cy="96.5" r="3" fill="#58a6ff" />
+    <text class="proj-txt" x="668" y="100">Road Condition Pipeline</text>
+
+    <rect class="node" x="642" y="116" width="222" height="27" rx="6" />
+    <circle cx="642" cy="129.5" r="2.2" fill="#58a6ff" />
+    <circle cx="656" cy="129.5" r="3" fill="#58a6ff" />
+    <text class="proj-txt" x="668" y="133">SignSTEM</text>
+
+    <rect class="node" x="642" y="149" width="222" height="27" rx="6" />
+    <circle cx="642" cy="162.5" r="2.2" fill="#3fb950" />
+    <circle cx="656" cy="162.5" r="3" fill="#3fb950" />
+    <text class="proj-txt" x="668" y="166">Campus Pulse</text>
+
+    <rect class="node" x="642" y="182" width="222" height="27" rx="6" />
+    <circle cx="642" cy="195.5" r="2.2" fill="#3fb950" />
+    <circle cx="656" cy="195.5" r="3" fill="#3fb950" />
+    <text class="proj-txt" x="668" y="199">AI Teacher Studio</text>
+
+    <rect class="node" x="642" y="215" width="222" height="27" rx="6" />
+    <circle cx="642" cy="228.5" r="2.2" fill="#f78166" />
+    <circle cx="656" cy="228.5" r="3" fill="#f78166" />
+    <text class="proj-txt" x="668" y="232">MineGuard AI</text>
+
+    <rect class="node" x="642" y="248" width="222" height="27" rx="6" />
+    <circle cx="642" cy="261.5" r="2.2" fill="#f78166" />
+    <circle cx="656" cy="261.5" r="3" fill="#f78166" />
+    <text class="proj-txt" x="668" y="265">Offline Solar Edge AI</text>
+
+    <rect class="node" x="642" y="281" width="222" height="27" rx="6" />
+    <circle cx="642" cy="294.5" r="2.2" fill="#f78166" />
+    <circle cx="656" cy="294.5" r="3" fill="#f78166" />
+    <text class="proj-txt" x="668" y="298">Wildlife &amp; Disaster Mesh</text>
+
+    <rect class="node" x="642" y="314" width="222" height="27" rx="6" />
+    <circle cx="642" cy="327.5" r="2.2" fill="#d29922" />
+    <circle cx="656" cy="327.5" r="3" fill="#d29922" />
+    <text class="proj-txt" x="668" y="331">CHEAT Dataset Setup</text>
+  </g>
+
+  <line x1="24" y1="366" x2="876" y2="366" stroke="#21262d" stroke-width="1" />
+  <text class="col-hdr" x="36" y="385">MAP LEGEND</text>
+
+  <g>
+    <circle cx="36" cy="400" r="3.5" fill="#f89820" />
+    <text class="leg-txt" x="48" y="404">Java</text>
+
+    <circle cx="130" cy="400" r="3.5" fill="#3776ab" />
+    <text class="leg-txt" x="142" y="404">Python</text>
+
+    <circle cx="236" cy="400" r="3.5" fill="#3178c6" />
+    <text class="leg-txt" x="248" y="404">TypeScript</text>
+
+    <circle cx="376" cy="400" r="3.5" fill="#f1e05a" />
+    <text class="leg-txt" x="388" y="404">JavaScript</text>
+
+    <circle cx="524" cy="400" r="3.5" fill="#f34b7d" />
+    <text class="leg-txt" x="536" y="404">C / C++</text>
+
+    <circle cx="650" cy="400" r="3.5" fill="#e38c00" />
+    <text class="leg-txt" x="662" y="404">SQL</text>
+
+    <circle cx="36" cy="423" r="3.5" fill="#58a6ff" />
+    <text class="leg-txt" x="48" y="427">AI / Vision</text>
+
+    <circle cx="220" cy="423" r="3.5" fill="#3fb950" />
+    <text class="leg-txt" x="232" y="427">Web / Systems</text>
+
+    <circle cx="440" cy="423" r="3.5" fill="#f78166" />
+    <text class="leg-txt" x="452" y="427">Edge IoT</text>
+
+    <circle cx="590" cy="423" r="3.5" fill="#d29922" />
+    <text class="leg-txt" x="602" y="427">Data / Research</text>
+  </g>
+</svg>

@@ -20,8 +20,6 @@
   <a href="mailto:s.ravishankar5048@gmail.com">Email</a>
 </p>
 
-<br />
-
 <p align="center">
   <img src="assets/project-map.svg" alt="Animated Project Atlas mapping languages, domains, and projects" width="100%" />
 </p>
@@ -29,30 +27,27 @@
 <details>
 <summary><strong>Languages, tools &amp; what I work with</strong></summary>
 
-| Area | Stack |
-| :--- | :--- |
-| **Languages** | Java (Certified), Python, TypeScript, JavaScript, C, C++, SQL |
-| **AI &amp; Data** | YOLOv8, computer vision, assistive NLP, stratified sampling pipelines |
-| **Edge IoT** | ESP32, ESP8266, Raspberry Pi, LoRa mesh sensing, camera &amp; sensor prototyping |
-| **Web &amp; Backend** | React, Next.js, Node.js, Supabase, Vercel |
+| Area | Focus |
+|---|---|
+| Languages | Java (Certified), Python, TypeScript, JavaScript, C, C++, SQL |
+| AI &amp; Data | YOLOv8, computer vision, assistive NLP, stratified sampling pipelines |
+| Edge IoT | ESP32, ESP8266, Raspberry Pi, LoRa mesh sensing, camera and sensor prototyping |
+| Web &amp; Backend | React, Next.js, Node.js, Supabase, Vercel |
 
 </details>
 
 <details>
 <summary><strong>About &amp; current focus</strong></summary>
 
-Second-year B.Tech AI &amp; Data Science student at Kongu Engineering College (2025–2029). I prefer shipping end-to-end prototypes—moving hardware builds from breadboard tests to field demos, and pairing ML pipelines with usable interfaces. Open to AI/DS, computer vision, and Edge IoT internship opportunities.
+Second-year B.Tech AI &amp; Data Science student at Kongu Engineering College (2025–2029). I enjoy shipping end-to-end prototypes, moving hardware builds from breadboard tests to field demos, and pairing ML pipelines with usable interfaces. I’m open to AI/DS, computer vision, and Edge IoT internship opportunities.
 
 </details>
 
-<br />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ravishankars-ui/ravishankars-ui/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ravishankars-ui/ravishankars-ui/output/github-contribution-grid-snake.svg" />
   <img src="https://raw.githubusercontent.com/ravishankars-ui/ravishankars-ui/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution graph" width="100%" />
 </picture>
-
----
 
 ## Frontend &amp; assistive projects
 
@@ -81,8 +76,6 @@ Second-year B.Tech AI &amp; Data Science student at Kongu Engineering College (2
     </td>
   </tr>
 </table>
-
----
 
 ## Backend, AI &amp; data projects
 
@@ -117,15 +110,13 @@ Second-year B.Tech AI &amp; Data Science student at Kongu Engineering College (2
   </tr>
   <tr>
     <td colspan="2" align="center" valign="top">
-      <a href="https://github.com/ravishankars-ui/sem-4-miniproject"><img src="assets/projects/cheat-data.svg" alt="CHEAT dataset project illustration" width="48%" /></a><br />
+      <a href="https://github.com/ravishankars-ui/sem-4-miniproject"><img src="assets/projects/cheat-data.svg" alt="CHEAT Dataset Setup project illustration" width="48%" /></a><br />
       <strong>CHEAT Dataset Setup</strong><br />
       Reproducible, stratified sampling of academic abstracts.
     </td>
   </tr>
 </table>
 
-<br />
-
 <p align="center">
-  <sub>Original SVG illustrations, not screenshots. Projects are grouped by primary interface or systems focus. See the <a href="https://ravishankars-ui.github.io/#projects">portfolio for project details</a> and <a href="https://ravishankars-ui.github.io/#achievements">awards and credentials</a>.</sub>
+  <sub>Original SVG illustrations, not screenshots. See the <a href="https://ravishankars-ui.github.io/#projects">portfolio for project details</a> and <a href="https://ravishankars-ui.github.io/#achievements">awards and credentials</a>.</sub>
 </p>
